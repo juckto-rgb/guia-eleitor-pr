@@ -3,7 +3,7 @@
 Ferramenta **gratuita, apartidária e não comercial** que reúne, em um só lugar, os dados oficiais dos candidatos às Eleições 2026 no Paraná — para o eleitor pesquisar, comparar e decidir com base em **fato com fonte**.
 
 - **No ar:** https://guiaeleitorpr.sorttie.com.br
-- **Reúso de dados abertos homologado:** [dados.gov.br/dados/reuso/212](https://dados.gov.br/dados/reuso/212) (concorrendo no 2º Concurso de Reúso de Dados)
+- **Reúso de dados abertos homologado:** [dados.gov.br/dados/reuso/212](https://dados.gov.br/dados/reuso/212)
 - **Iniciativa:** [Sorttie](https://www.sorttie.com.br) — Marketing & Conteúdo
 
 ---
